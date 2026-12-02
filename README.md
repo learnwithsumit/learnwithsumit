@@ -74,11 +74,11 @@ I'm Sumit Saha (Dhaka, Bangladesh), a Bangladeshi <img src="assets/bangladesh.pn
 ### 📺 &emsp;Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [LangChain Crash Course: Build a Generative UI AI Agent with MCP](https://www.youtube.com/watch?v=ooq1k_y_Zco)
 - [How to Build a Website, App &amp; Admin Panel with AI for $35 | VibeStudio by Vibe96](https://www.youtube.com/watch?v=_VUs1Q0GECE)
 - [Vercel AI SDK Crash Course: Build a Next.js AI Agent from Scratch](https://www.youtube.com/watch?v=obim9ba6Vmg)
 - [Python FastAPI Tutorial for JavaScript Developers| Build &amp; Deploy a Python API](https://www.youtube.com/watch?v=8Dj1wH1UM5k)
 - [AI Powered Software Development to Entrepreneurship - Story of Vibe96.com](https://www.youtube.com/watch?v=-Cj2dRpfwTo)
-- [Stop Building Slow React Apps: The Local-First Architecture &lpar;RxDB Tutorial&rpar;](https://www.youtube.com/watch?v=cHfJnK8-H4I)
 <!-- YOUTUBE:END -->
 
 #### Business
